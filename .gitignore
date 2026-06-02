@@ -4,9 +4,11 @@ __pycache__/
 .ipynb_checkpoints/
 .env
 .DS_Store
+markdown/*.md
 models/*.joblib
 data/raw/*.csv
 data/interim/*.csv
 data/processed/*.csv
 reports/figures/*.png
 reports/tables/*.csv
+
