@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Model files (opsional — uncomment jika tidak mau push ke GitHub)
+# models/*.pkl
+
+# Output data (generated dari notebook, tidak perlu di-push)
+outputs/processed_data/X_train.csv
+outputs/processed_data/X_test.csv
+outputs/processed_data/y_train.csv
+outputs/processed_data/y_test.csv
+
+# OS
+.DS_Store
+Thumbs.db
